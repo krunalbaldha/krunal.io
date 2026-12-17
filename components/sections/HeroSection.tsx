@@ -66,7 +66,7 @@ export default function HeroSection() {
             <Magnetic>
               <Button variant="outlinePremium" size="lg" asChild>
                 <a
-                  href="/resume/Krunal%20Baldha%20-%20PM%20Main%20.pdf"
+                  href="/resume/Krunal%20Baldha%20-%20Resume.pdf"
                   download="Krunal Baldha - Resume.pdf"
                 >
                   <svg width="14" height="14" viewBox="0 0 16 16" fill="none" aria-hidden="true" className="mr-2 shrink-0">
@@ -83,7 +83,7 @@ export default function HeroSection() {
             {[
               { value: 16, suffix: '+', label: 'Projects Delivered' },
               { value: 5, suffix: '★', label: 'Client Satisfaction' },
-              { value: 2, suffix: '+', label: 'Years in Product' },
+              { value: 3, suffix: '+', label: 'Years in Product' },
             ].map((s, i) => (
               <div key={s.label} className="flex items-center gap-6 sm:gap-8">
                 {i > 0 && <div className="h-8 w-px bg-[#c8d4ff]/60" />}

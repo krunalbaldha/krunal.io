@@ -1,5 +1,6 @@
 'use client'
 
+import Image from 'next/image';
 import { useRef, useState, useEffect } from 'react';
 
 const productTags = [
@@ -19,6 +20,22 @@ const productTags = [
   { name: 'ABC', type: 'Project' },
 ] as const;
 
+const liquifyHighlights = [
+  'Website & Mobile App UI/UX',
+  'User & Market Research',
+  'RBI · IT Act · DPDP Compliance',
+  'AI-Accelerated Workflows',
+] as const;
+
+const liquifyPoints = [
+  'Drove end-to-end product initiatives across the SDLC from ideation and requirements to release.',
+  "Improved the UI/UX of Liquify's website and mobile application for simpler, smoother user journeys.",
+  'Conducted user and market research to uncover pain points, track industry trends, and guide product decisions.',
+  'Ensured product compliance with RBI guidelines, the Information Technology Act, 2000, and the DPDP Act.',
+  'Collaborated with design and engineering teams to build, validate, and ship software and website features.',
+  'Leveraged AI tools to accelerate research, product documentation, and day-to-day execution.',
+] as const;
+
 const apmPoints = [
   'Led feature execution from ideation to launch across multiple SaaS products.',
   'Conducted user and market research to improve prioritization and product decisions.',
@@ -26,6 +43,51 @@ const apmPoints = [
   'Managed sprint planning, backlog grooming, and Agile workflows for faster execution.',
   'Improved release quality through structured QA validation and automation support.',
 ] as const;
+
+const secondaryRoles = [
+  {
+    period: 'Jan 2023 — Oct 2023',
+    title: 'Placement & Training Coordinator',
+    company: 'LJ University · Volunteer',
+    summary:
+      'Managed placement operations and coordination workflows for 500+ students while improving communication efficiency and operational execution.',
+    points: [
+      'Improved placement workflow efficiency by 35%.',
+      'Coordinated scheduling, communication, and recruiter operations.',
+      'Increased participation through streamlined event execution.',
+    ],
+  },
+  {
+    period: 'Jan 2021 — Jun 2022',
+    title: 'Software Engineer (Python Developer)',
+    company: 'Identiq InfoTech',
+    summary:
+      'Built and optimized Python-based backend services and REST APIs for enterprise applications, establishing a strong foundation in software architecture, SQL performance, and SDLC delivery.',
+    points: [
+      'Developed and maintained Python backend services and REST APIs for enterprise applications.',
+      'Optimized SQL queries and backend modules, reducing API response time by 25% while improving scalability.',
+      'Diagnosed production issues through debugging and root cause analysis alongside Product and QA teams.',
+      'Promoted from Intern to Software Engineer within six months based on performance, technical contribution, and ownership.',
+    ],
+  },
+] as const;
+
+function ResponsibilityList({ points }: { points: readonly string[] }) {
+  return (
+    <ul className="flex flex-col gap-3">
+      {points.map((point) => (
+        <li key={point} className="group flex items-start gap-3 transition-all hover:translate-x-1">
+          <span className="mt-[3px] flex h-[20px] w-[20px] shrink-0 items-center justify-center rounded-full bg-[#eef2ff] shadow-sm ring-1 ring-[#e0e7ff] transition-colors group-hover:bg-[#e0e7ff] group-hover:ring-[#c7d2fe]">
+            <svg className="h-[11px] w-[11px] text-[#5b75da]" fill="none" viewBox="0 0 24 24" stroke="currentColor" strokeWidth={3.5}>
+              <path strokeLinecap="round" strokeLinejoin="round" d="M5 13l4 4L19 7" />
+            </svg>
+          </span>
+          <p className="text-[13.5px] leading-[1.65] text-[#47536d]">{point}</p>
+        </li>
+      ))}
+    </ul>
+  );
+}
 
 // Project showcase details are hidden in current version.
 
@@ -74,17 +136,93 @@ export default function WorkSection() {
           </h2>
         </div>
 
+        {/* ── Current Role: Liquify ── */}
+        <div className="mb-5 rounded-[28px] p-6 glass-card-strong sm:p-7 lg:p-8">
+          <div className="grid grid-cols-1 gap-6 lg:grid-cols-[0.95fr_1.15fr] lg:gap-8">
+            <div>
+              {/* Header row */}
+              <div className="flex flex-wrap items-start justify-between gap-3">
+                <div>
+                  <div className="inline-flex rounded-full px-3 py-1.5 text-[12px] font-semibold uppercase tracking-[0.16em] text-[#5b75da] glass-badge">
+                    Sep 2026 — Present
+                  </div>
+                  <h3 className="mt-4 text-[26px] font-semibold tracking-[-0.03em] text-[#1c2438] sm:text-[28px]">
+                    Associate Product Manager
+                  </h3>
+                  <p className="mt-1 text-[15px] font-medium text-[#405172]">Liquify</p>
+                </div>
+                <div className="inline-flex w-fit items-center gap-2 rounded-full px-4 py-2 text-[13px] font-medium text-[#4a5d8f] glass-badge">
+                  <span className="h-2 w-2 rounded-full bg-[#22c55e]" />
+                  Current Role
+                </div>
+              </div>
+
+              <p className="mt-5 text-[15px] leading-[1.85] text-[#586177]">
+                Driving end-to-end product initiatives across Liquify&apos;s website, mobile application, and enterprise workflows combining user and market research, UI/UX improvements, regulatory compliance, and AI-assisted product execution.
+              </p>
+
+              {/* Google Play App Proof Strip */}
+              <div className="mt-5 flex flex-wrap items-center justify-between gap-3 rounded-[20px] border border-white/80 bg-white/65 px-4 py-3 shadow-[0_4px_16px_rgba(99,102,241,0.06)]">
+                <div className="flex items-center gap-3 min-w-0">
+                  <Image
+                    src="/images/liquify-icon.png"
+                    alt="Liquify Android app icon"
+                    width={44}
+                    height={44}
+                    className="h-11 w-11 shrink-0 rounded-[12px] object-cover shadow-sm"
+                  />
+                  <div className="min-w-0">
+                    <div className="flex flex-wrap items-center gap-2">
+                      <p className="text-[14px] font-semibold text-[#1c2438]">Liquify</p>
+                      <span className="rounded-full bg-[#eef2ff] px-2 py-0.5 text-[11px] font-semibold text-[#5b75da]">
+                        Google Play
+                      </span>
+                    </div>
+                    <p className="truncate text-[12px] text-[#586177]">
+                      Sumanju Technologies Private Limited
+                    </p>
+                  </div>
+                </div>
+
+                <div className="inline-flex items-center gap-1.5 rounded-full border border-emerald-200/80 bg-emerald-50/80 px-3 py-1.5 text-[12px] font-semibold text-emerald-700">
+                  <span className="h-1.5 w-1.5 rounded-full bg-emerald-500" />
+                  50K+ Downloads
+                </div>
+              </div>
+
+              {/* Key focus areas */}
+              <div className="mt-5 flex flex-wrap gap-2">
+                {liquifyHighlights.map((tag) => (
+                  <span
+                    key={tag}
+                    className="inline-flex items-center rounded-full border border-indigo-200/80 bg-white/80 px-3 py-1.5 text-[12px] font-semibold text-[#475896] shadow-[0_2px_10px_rgba(99,102,241,0.08)]"
+                  >
+                    {tag}
+                  </span>
+                ))}
+              </div>
+            </div>
+
+            <div className="lg:border-l lg:border-[#c8d4ff]/50 lg:pl-8">
+              <h4 className="mb-3 text-[12px] font-semibold uppercase tracking-wider text-[#7c8aa3]">
+                Core Responsibilities
+              </h4>
+              <ResponsibilityList points={liquifyPoints} />
+            </div>
+          </div>
+        </div>
+
         {/* ── Two-column grid ── */}
         <div className="grid grid-cols-1 gap-5 lg:grid-cols-2">
 
-          {/* ══ Left: APM card ══ */}
+          {/* ══ Left: 7Span card ══ */}
           <div className="rounded-[28px] p-6 glass-card-strong sm:p-7 lg:p-8">
 
             {/* Header row */}
             <div className="flex flex-wrap items-start justify-between gap-3">
               <div>
                 <div className="inline-flex rounded-full px-3 py-1.5 text-[12px] font-semibold uppercase tracking-[0.16em] text-[#5b75da] glass-badge">
-                  Jan 2024 — Present
+                  Jan 2024 — Aug 2026
                 </div>
                 <h3 className="mt-4 text-[26px] font-semibold tracking-[-0.03em] text-[#1c2438] sm:text-[28px]">
                   Associate Product Manager
@@ -92,7 +230,7 @@ export default function WorkSection() {
                 <p className="mt-1 text-[15px] font-medium text-[#405172]">7Span</p>
               </div>
               <div className="inline-flex w-fit items-center rounded-full px-4 py-2 text-[13px] font-medium text-[#4a5d8f] glass-badge">
-                Core Role
+                Previous Role
               </div>
             </div>
 
@@ -134,8 +272,8 @@ export default function WorkSection() {
                   </svg>
                 </button>
 
-                {/* Fixed-width scrollable track — shows exactly 5 pills */}
-                <div className="relative overflow-hidden" style={{ width: TRACK_W }}>
+                {/* Scrollable track — up to 5 pills visible */}
+                <div className="relative min-w-0 flex-1 overflow-hidden" style={{ maxWidth: TRACK_W }}>
                   {/* Left fade */}
                   <div
                     className="pointer-events-none absolute inset-y-0 left-0 z-10 w-6 transition-opacity duration-200"
@@ -204,74 +342,34 @@ export default function WorkSection() {
               <h4 className="text-[12px] font-semibold uppercase tracking-wider text-[#7c8aa3] mb-3">
                 Core Responsibilities
               </h4>
-              <ul className="flex flex-col gap-3">
-                {apmPoints.map((point) => (
-                  <li key={point} className="group flex items-start gap-3 transition-all hover:translate-x-1">
-                    <span className="mt-[3px] flex h-[20px] w-[20px] shrink-0 items-center justify-center rounded-full bg-[#eef2ff] shadow-sm ring-1 ring-[#e0e7ff] transition-colors group-hover:bg-[#e0e7ff] group-hover:ring-[#c7d2fe]">
-                      <svg className="h-[11px] w-[11px] text-[#5b75da]" fill="none" viewBox="0 0 24 24" stroke="currentColor" strokeWidth={3.5}>
-                        <path strokeLinecap="round" strokeLinejoin="round" d="M5 13l4 4L19 7" />
-                      </svg>
-                    </span>
-                    <p className="text-[13.5px] leading-[1.65] text-[#47536d]">{point}</p>
-                  </li>
-                ))}
-              </ul>
+              <ResponsibilityList points={apmPoints} />
             </div>
           </div>
 
           {/* ══ Right: Other roles ══ */}
           <div className="flex flex-col gap-5">
-
-            <div className="rounded-[28px] p-6 glass-card sm:p-7">
-              <div className="inline-flex rounded-full px-3 py-1.5 text-[12px] font-semibold uppercase tracking-[0.16em] text-[#5b75da] glass-badge">
-                Jan 2023 — Oct 2023
+            {secondaryRoles.map((role) => (
+              <div key={`${role.title}-${role.company}`} className="rounded-[28px] p-6 glass-card sm:p-7">
+                <div className="inline-flex rounded-full px-3 py-1.5 text-[12px] font-semibold uppercase tracking-[0.16em] text-[#5b75da] glass-badge">
+                  {role.period}
+                </div>
+                <h3 className="mt-4 text-[22px] font-semibold leading-[1.25] tracking-[-0.03em] text-[#1c2438]">
+                  {role.title}
+                </h3>
+                <p className="mt-1 text-[14px] font-medium text-[#31415f]">{role.company}</p>
+                <p className="mt-4 text-[14px] leading-[1.85] text-[#586177]">
+                  {role.summary}
+                </p>
+                <ul className="mt-3 flex flex-col gap-2">
+                  {role.points.map((point) => (
+                    <li key={point} className="flex items-start gap-2.5 text-[14px] leading-[1.7] text-[#586177]">
+                      <span className="mt-[7px] h-1.5 w-1.5 shrink-0 rounded-full bg-[#6f8cff]/70" />
+                      {point}
+                    </li>
+                  ))}
+                </ul>
               </div>
-              <h3 className="mt-4 text-[22px] font-semibold leading-[1.25] tracking-[-0.03em] text-[#1c2438]">
-                Placement &amp; Training Coordinator
-              </h3>
-              <p className="mt-1 text-[14px] font-medium text-[#31415f]">LJ University · Volunteer</p>
-              <p className="mt-4 text-[14px] leading-[1.85] text-[#586177]">
-                Managed placement operations and coordination workflows for 500+ students while improving communication efficiency and operational execution.
-              </p>
-              <ul className="mt-3 flex flex-col gap-2">
-                {[
-                  'Improved placement workflow efficiency by 35%.',
-                  'Coordinated scheduling, communication, and recruiter operations.',
-                  'Increased participation through streamlined event execution.',
-                ].map((point) => (
-                  <li key={point} className="flex items-start gap-2.5 text-[14px] leading-[1.7] text-[#586177]">
-                    <span className="mt-[7px] h-1.5 w-1.5 shrink-0 rounded-full bg-[#6f8cff]/70" />
-                    {point}
-                  </li>
-                ))}
-              </ul>
-            </div>
-
-            <div className="rounded-[28px] p-6 glass-card sm:p-7">
-              <div className="inline-flex rounded-full px-3 py-1.5 text-[12px] font-semibold uppercase tracking-[0.16em] text-[#5b75da] glass-badge">
-                Jan 2021 — Jun 2022
-              </div>
-              <h3 className="mt-4 text-[22px] font-semibold leading-[1.25] tracking-[-0.03em] text-[#1c2438]">
-                Software Engineer (Python Developer)
-              </h3>
-              <p className="mt-1 text-[14px] font-medium text-[#31415f]">Identiq InfoTech</p>
-              <p className="mt-4 text-[14px] leading-[1.85] text-[#586177]">
-                Built backend services and APIs focused on scalability, optimization, and performance improvements for client-facing applications.
-              </p>
-              <ul className="mt-3 flex flex-col gap-2">
-                {[
-                  'Reduced API latency by 25% through backend optimization.',
-                  'Developed scalable Python services and REST APIs.',
-                  'Collaborated with product and QA teams for smoother SDLC delivery.',
-                ].map((point) => (
-                  <li key={point} className="flex items-start gap-2.5 text-[14px] leading-[1.7] text-[#586177]">
-                    <span className="mt-[7px] h-1.5 w-1.5 shrink-0 rounded-full bg-[#6f8cff]/70" />
-                    {point}
-                  </li>
-                ))}
-              </ul>
-            </div>
-
+            ))}
           </div>
         </div>
       </div>

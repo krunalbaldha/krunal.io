@@ -1,5 +1,12 @@
 const highlightStats = [
   {
+    title: '50K+ Play Store Downloads',
+    subtitle: 'scaling mobile & web UX on Google Play',
+    brand: 'Liquify',
+    accent: 'Mobile & Web',
+    color: '#7c3aed',
+  },
+  {
     title: '30% Reduction in Bug Leakage',
     subtitle: 'through QA strategy & automation',
     brand: 'Quality',

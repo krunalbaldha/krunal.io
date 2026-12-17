@@ -4,8 +4,8 @@ import { Button } from '@/components/ui/button';
 
 const aboutStats = [
   {
-    title: '2+ Years in Product',
-    description: 'Built SaaS products end-to-end with full ownership.',
+    title: '3+ Years in Product',
+    description: '4+ years in software, building SaaS & mobile products end-to-end.',
     icon: '🚀',
     color: '#6f8cff',
   },
@@ -31,10 +31,12 @@ const aboutStats = [
 
 const expertiseTags = [
   'Product Strategy',
+  'AI Product Management',
   'Roadmap Planning',
   'Feature Prioritisation',
   'PRD & User Stories',
   'Product Discovery',
+  'Regulatory Compliance',
   'Agile / Scrum',
   'Sprint Planning',
   'Backlog Grooming',
@@ -120,11 +122,11 @@ export default function AboutSection() {
 
               <div className="space-y-4 text-[14.5px] leading-[1.85] text-[#5b657c] font-medium">
                 <p>
-                  I&apos;m a results-driven Associate Product Manager with 2+ years of experience delivering SaaS products end-to-end. I specialize in product strategy, roadmap planning, PRD development, Agile execution, user stories, KPI tracking, and data-driven product decisions.
+                  I&apos;m a results-driven Associate Product Manager with 3+ years of Product Management experience and 4+ years in the software industry, delivering SaaS and AI-powered products end-to-end. I specialize in product strategy, roadmap planning, PRD development, Agile execution, user stories, KPI tracking, and data-driven product decisions.
                 </p>
 
                 <p>
-                  I&apos;ve worked across products like Vepaar, Pagemaker, Nexthire, Webmine, and D2Cguru, contributing from feature ideation to release. My strength is combining product thinking, QA discipline, and cross-functional collaboration to ship quality products users love.
+                  Currently driving product and UX initiatives at Liquify (50K+ Play Store downloads), and previously shipped SaaS products including Vepaar, Pagemaker, Nexthire, Webmine, and D2Cguru from ideation to release. My strength is combining product thinking, QA discipline, and cross-functional collaboration to ship quality products users love.
                 </p>
               </div>
             </div>
@@ -137,7 +139,7 @@ export default function AboutSection() {
                   className="group/btn rounded-full h-[50px] px-8 border-indigo-200/80 bg-white hover:bg-gradient-to-r hover:from-[#3d5aff] hover:to-[#5c6eff] hover:text-white hover:border-transparent shadow-[0_4px_12px_rgba(99,102,241,0.05)] hover:shadow-[0_8px_20px_rgba(61,90,255,0.22)] hover:translate-y-[-2px] active:translate-y-[0px] transition-all duration-300 text-[14px] font-bold"
                 >
                   <a
-                    href="/resume/Krunal%20Baldha%20-%20PM%20Main%20.pdf"
+                    href="/resume/Krunal%20Baldha%20-%20Resume.pdf"
                     download="Krunal Baldha - Resume.pdf"
                     className="flex items-center"
                   >
